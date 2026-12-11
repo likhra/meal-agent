@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obsidian-meal-agent-lab"
+version = "1.0.0"
+description = "Учебный Telegram-агент дневника питания"
+requires-python = ">=3.11"
+dependencies = ["tzdata==2025.2"]
+
+[tool.setuptools.packages.find]
+include = ["mealbot*"]
